@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Vault: Photo & Password Guard - Calculator Vault, AI Video Face Blur & Secure Gallery</title>
-    <meta name="description" content="Vault: Photo & Password Guard is the ultimate 100% offline privacy vault for Android. Hide photos & videos, AI video face blur, lock passwords with system autofill, disguise as a real calculator, and run local AI.">
+    <title>Vault: Photo & Password Guard - Calculator Vault, AI Video Face Blur, Timeline Video Editor & Secure Gallery</title>
+    <meta name="description" content="Vault: Photo & Password Guard is the ultimate 100% offline privacy vault for Android. Hide photos & videos, AI video face blur, timeline video editor, lock passwords with 2FA autofill, calculator disguise, ID scanner & local AI.">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -34,18 +34,20 @@
             <img src="img_1.png" alt="Vault Logo" class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl object-cover border border-blue-500/40 shadow-sm group-hover:scale-105 transition-transform shrink-0">
             <div class="flex flex-col min-w-0">
                 <span class="text-sm sm:text-base font-extrabold tracking-tight brand-font gradient-text truncate">Vault: Photo & Password Guard</span>
-                <span class="text-[8px] sm:text-[9px] text-slate-400 font-bold uppercase tracking-wider truncate">100% Offline • AI Video Blur • Calculator Disguise</span>
+                <span class="text-[8px] sm:text-[9px] text-slate-400 font-bold uppercase tracking-wider truncate">100% Offline • AI Video Blur • Timeline Editor • Calculator Disguise</span>
             </div>
         </a>
 
         <!-- Desktop Navigation Links -->
-        <div class="hidden lg:flex items-center gap-6 text-xs font-semibold text-slate-300 overflow-x-auto py-1 no-scrollbar">
+        <div class="hidden lg:flex items-center gap-5 text-xs font-semibold text-slate-300 overflow-x-auto py-1 no-scrollbar">
             <a href="#photo-vault" class="hover:text-blue-400 transition-colors whitespace-nowrap flex items-center gap-1.5"><i class="fas fa-images text-blue-400"></i>Photo Vault</a>
             <a href="#video-blur" class="hover:text-blue-400 transition-colors whitespace-nowrap flex items-center gap-1.5"><i class="fas fa-video-slash text-rose-400"></i>AI Video Blur</a>
-            <a href="#passwords" class="hover:text-blue-400 transition-colors whitespace-nowrap flex items-center gap-1.5"><i class="fas fa-key text-emerald-400"></i>Autofill</a>
+            <a href="#video-editor" class="hover:text-blue-400 transition-colors whitespace-nowrap flex items-center gap-1.5"><i class="fas fa-film text-purple-400"></i>Video Editor</a>
+            <a href="#passwords" class="hover:text-blue-400 transition-colors whitespace-nowrap flex items-center gap-1.5"><i class="fas fa-key text-emerald-400"></i>Autofill & 2FA</a>
             <a href="#stealth" class="hover:text-blue-400 transition-colors whitespace-nowrap flex items-center gap-1.5"><i class="fas fa-calculator text-indigo-400"></i>Stealth</a>
-            <a href="#layouts-themes" class="hover:text-blue-400 transition-colors whitespace-nowrap flex items-center gap-1.5"><i class="fas fa-palette text-pink-400"></i>5 Themes</a>
+            <a href="#layouts-themes" class="hover:text-blue-400 transition-colors whitespace-nowrap flex items-center gap-1.5"><i class="fas fa-palette text-pink-400"></i>6 Themes</a>
             <a href="#ai-assistant" class="hover:text-blue-400 transition-colors whitespace-nowrap flex items-center gap-1.5"><i class="fas fa-brain text-purple-400"></i>Local AI</a>
+            <a href="#id-scanner" class="hover:text-blue-400 transition-colors whitespace-nowrap flex items-center gap-1.5"><i class="fas fa-id-card text-cyan-400"></i>ID Scanner</a>
             <a href="#quick-start" class="hover:text-blue-400 transition-colors whitespace-nowrap flex items-center gap-1.5"><i class="fas fa-bolt text-amber-400"></i>Guide</a>
             <a href="#faq" class="hover:text-blue-400 transition-colors whitespace-nowrap flex items-center gap-1.5"><i class="fas fa-circle-question text-slate-400"></i>FAQ</a>
         </div>
@@ -71,11 +73,15 @@
         <span class="text-slate-800">•</span>
         <a href="#video-blur" class="hover:text-blue-400 whitespace-nowrap flex items-center gap-1"><i class="fas fa-video-slash text-rose-400 text-[10px]"></i>AI Blur</a>
         <span class="text-slate-800">•</span>
-        <a href="#passwords" class="hover:text-blue-400 whitespace-nowrap flex items-center gap-1"><i class="fas fa-key text-emerald-400 text-[10px]"></i>Autofill</a>
+        <a href="#video-editor" class="hover:text-blue-400 whitespace-nowrap flex items-center gap-1"><i class="fas fa-film text-purple-400 text-[10px]"></i>Video Editor</a>
+        <span class="text-slate-800">•</span>
+        <a href="#passwords" class="hover:text-blue-400 whitespace-nowrap flex items-center gap-1"><i class="fas fa-key text-emerald-400 text-[10px]"></i>Autofill & 2FA</a>
         <span class="text-slate-800">•</span>
         <a href="#stealth" class="hover:text-blue-400 whitespace-nowrap flex items-center gap-1"><i class="fas fa-calculator text-indigo-400 text-[10px]"></i>Calculator</a>
         <span class="text-slate-800">•</span>
         <a href="#ai-assistant" class="hover:text-blue-400 whitespace-nowrap flex items-center gap-1"><i class="fas fa-brain text-purple-400 text-[10px]"></i>AI</a>
+        <span class="text-slate-800">•</span>
+        <a href="#id-scanner" class="hover:text-blue-400 whitespace-nowrap flex items-center gap-1"><i class="fas fa-id-card text-cyan-400 text-[10px]"></i>ID Scanner</a>
         <span class="text-slate-800">•</span>
         <a href="#quick-start" class="hover:text-blue-400 whitespace-nowrap flex items-center gap-1"><i class="fas fa-bolt text-amber-400 text-[10px]"></i>Guide</a>
         <span class="text-slate-800">•</span>
@@ -99,12 +105,12 @@
 
     <!-- Subtitle -->
     <div class="text-lg sm:text-2xl lg:text-3xl font-black tracking-tight text-slate-100 mb-4">
-        Your Photos, Passwords & Documents — <span class="text-purple-400">Private. Always.</span>
+        Your Photos, Passwords, Videos & Credentials — <span class="text-purple-400">Private. Always.</span>
     </div>
 
     <!-- Descriptive Paragraph -->
     <p class="text-xs sm:text-base md:text-lg text-slate-300/90 max-w-2xl mx-auto mb-8 sm:mb-10 leading-relaxed font-medium">
-        Keep your most important files, photos, videos, and credentials safe on your device — with powerful on-device AI. 100% offline with zero internet permissions required.
+        Keep your most important files, photos, videos, passwords, and documents safe on your device — with timeline video editing, AI video face blur, 2FA authenticator, ID scanner, and on-device AI. 100% offline with zero internet permissions.
     </p>
 
     <!-- Action Buttons -->
@@ -162,8 +168,8 @@
         </div>
 
         <div class="p-3.5 sm:p-4 rounded-xl sm:rounded-2xl bg-slate-900/60 border border-slate-800/80 hover:border-emerald-500/50 flex flex-col justify-center items-center text-center transition-all shadow-md">
-            <div class="text-sm sm:text-base md:text-lg font-black text-emerald-400 mb-1 tracking-wider uppercase">5 THEMES</div>
-            <div class="text-[9px] sm:text-[10px] text-slate-400 font-bold uppercase tracking-wider">INCLUDES CRISP WHITE</div>
+            <div class="text-sm sm:text-base md:text-lg font-black text-emerald-400 mb-1 tracking-wider uppercase">6 THEMES</div>
+            <div class="text-[9px] sm:text-[10px] text-slate-400 font-bold uppercase tracking-wider">GLASS FROST & CRISP WHITE</div>
         </div>
     </div>
 
@@ -185,24 +191,25 @@
 <!-- Category Filter Tabs for Features -->
 <section id="features" class="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-20">
     <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-12">
-        <h2 class="text-2xl sm:text-4xl font-black mb-3 tracking-tight">Everything You Need to <span class="gradient-text">Protect Your Digital Life</span></h2>
+        <h2 class="text-2xl sm:text-4xl font-black mb-3 tracking-tight">Everything You Need to <span class="gradient-text">Protect & Manage Your Digital Life</span></h2>
         <p class="text-slate-400 text-xs sm:text-base">Explore all core capabilities extracted directly from the official Vault User Manual & Feature Guide.</p>
     </div>
 
     <!-- Interactive Horizontal Touch Scroll Filter Tabs -->
     <div class="flex items-center gap-2 mb-10 sm:mb-12 no-scrollbar overflow-x-auto pb-2 touch-scroll px-1">
-        <button onclick="filterFeatures('all')" class="tab-btn active px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0">All Features</button>
-        <button onclick="filterFeatures('media')" class="tab-btn px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0"><i class="fas fa-images mr-1.5 text-blue-400"></i>PhotoVault & Gallery</button>
-        <button onclick="filterFeatures('videoblur')" class="tab-btn px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0"><i class="fas fa-video-slash mr-1.5 text-rose-400"></i>AI Video & Image Blur</button>
-        <button onclick="filterFeatures('security')" class="tab-btn px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0"><i class="fas fa-shield-halved mr-1.5 text-indigo-400"></i>Security & Stealth</button>
-        <button onclick="filterFeatures('passwords')" class="tab-btn px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0"><i class="fas fa-key mr-1.5 text-emerald-400"></i>Passwords & Autofill</button>
-        <button onclick="filterFeatures('dashboards')" class="tab-btn px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0"><i class="fas fa-palette mr-1.5 text-pink-400"></i>Layouts & 5 Themes</button>
-        <button onclick="filterFeatures('ai')" class="tab-btn px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0"><i class="fas fa-brain mr-1.5 text-purple-400"></i>On-Device AI</button>
-        <button onclick="filterFeatures('scanner')" class="tab-btn px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0"><i class="fas fa-id-card mr-1.5 text-cyan-400"></i>ID Scanner & Tools</button>
-        <button onclick="filterFeatures('data')" class="tab-btn px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0"><i class="fas fa-database mr-1.5 text-amber-400"></i>Storage, Backups & Profiles</button>
+        <button onclick="filterFeatures('all', this)" class="tab-btn active px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0">All Features</button>
+        <button onclick="filterFeatures('media', this)" class="tab-btn px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0"><i class="fas fa-images mr-1.5 text-blue-400"></i>PhotoVault & Gallery</button>
+        <button onclick="filterFeatures('videoblur', this)" class="tab-btn px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0"><i class="fas fa-video-slash mr-1.5 text-rose-400"></i>AI Video Face Blur</button>
+        <button onclick="filterFeatures('videoeditor', this)" class="tab-btn px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0"><i class="fas fa-film mr-1.5 text-purple-400"></i>Timeline Video Editor</button>
+        <button onclick="filterFeatures('security', this)" class="tab-btn px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0"><i class="fas fa-shield-halved mr-1.5 text-indigo-400"></i>Security & Stealth</button>
+        <button onclick="filterFeatures('passwords', this)" class="tab-btn px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0"><i class="fas fa-key mr-1.5 text-emerald-400"></i>Passwords & 2FA Autofill</button>
+        <button onclick="filterFeatures('dashboards', this)" class="tab-btn px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0"><i class="fas fa-palette mr-1.5 text-pink-400"></i>Layouts, 6 Themes & Profiles</button>
+        <button onclick="filterFeatures('ai', this)" class="tab-btn px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0"><i class="fas fa-brain mr-1.5 text-purple-400"></i>On-Device AI</button>
+        <button onclick="filterFeatures('scanner', this)" class="tab-btn px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0"><i class="fas fa-id-card mr-1.5 text-cyan-400"></i>ID Scanner & Tools</button>
+        <button onclick="filterFeatures('data', this)" class="tab-btn px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0"><i class="fas fa-database mr-1.5 text-amber-400"></i>Storage, Backups & Profiles</button>
     </div>
 
-    <!-- Feature Grid (12 Comprehensive Cards) -->
+    <!-- Feature Grid (14 Comprehensive Cards) -->
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
 
         <!-- 1. PhotoVault & Media Suite -->
@@ -213,13 +220,14 @@
                 </div>
                 <h3 class="text-xl font-bold mb-2 text-white">PhotoVault & Integrated Quick Navigation Rail</h3>
                 <p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-4">
-                    Hide private photos, videos, and documents behind AES-256 GCM encryption. Includes an integrated 5-item Quick Navigation Rail for 1-tap switching between Gallery, Albums, Camera, People (AI face sorting), and Memories.
+                    Hide private photos, videos, and documents behind AES-256 GCM zero-knowledge encryption. Includes an integrated 5-item Quick Navigation Rail for 1-tap switching between Gallery, Albums, Secret Snap Camera, People (AI face clustering), and Memories.
                 </p>
             </div>
             <ul class="space-y-1.5 text-xs font-semibold text-slate-300 border-t border-slate-800/80 pt-3">
                 <li class="flex items-center gap-2"><i class="fas fa-check text-blue-400 text-[10px]"></i> 5-Item Quick Nav Rail (Gallery, Albums, Camera, People, Memories)</li>
                 <li class="flex items-center gap-2"><i class="fas fa-check text-blue-400 text-[10px]"></i> Secret Snap (Encrypted camera capture directly to vault)</li>
-                <li class="flex items-center gap-2"><i class="fas fa-check text-blue-400 text-[10px]"></i> Scrub EXIF Metadata (Remove GPS & camera details before sharing)</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-blue-400 text-[10px]"></i> Scrub EXIF Metadata (Remove GPS & camera specs before sharing)</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-blue-400 text-[10px]"></i> Slideshow with Audio Playlist & Custom Animations</li>
             </ul>
         </div>
 
@@ -231,17 +239,36 @@
                 </div>
                 <h3 class="text-xl font-bold mb-2 text-white">AI Video & Image Face Blur</h3>
                 <p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-4">
-                    On-device hardware-accelerated video anonymization (~85x speedup). Automatically detects and heavily blurs faces and sensitive text across mobile videos recorded in any camera orientation (0°, 90°, 180°, 270°).
+                    On-device hardware-accelerated GPU video anonymization (~85x speedup). Automatically detects and blurs faces and sensitive text across mobile videos in any orientation (0°, 90°, 180°, 270°).
                 </p>
             </div>
             <ul class="space-y-1.5 text-xs font-semibold text-slate-300 border-t border-slate-800/80 pt-3">
-                <li class="flex items-center gap-2"><i class="fas fa-check text-rose-400 text-[10px]"></i> Hardware-Accelerated On-Device GPU Encoding</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-rose-400 text-[10px]"></i> Hardware-Accelerated On-Device GPU Encoding (~85x Speedup)</li>
                 <li class="flex items-center gap-2"><i class="fas fa-check text-rose-400 text-[10px]"></i> Supports All Mobile Camera Rotations (0°, 90°, 180°, 270°)</li>
                 <li class="flex items-center gap-2"><i class="fas fa-check text-rose-400 text-[10px]"></i> Image Editor Selective Blur Brush (45-radius stack blur & 22x pixelate)</li>
             </ul>
         </div>
 
-        <!-- 3. Stealth Calculator Disguise -->
+        <!-- 3. Timeline Video Editor & Merger -->
+        <div id="video-editor" data-cat="videoeditor" class="feature-card feature-box p-6 rounded-2xl flex flex-col justify-between">
+            <div>
+                <div class="w-11 h-11 bg-purple-500/10 text-purple-400 rounded-xl flex items-center justify-center mb-4 text-xl border border-purple-500/20">
+                    <i class="fas fa-film"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2 text-white">Timeline Video Editor & Clip Merger</h3>
+                <p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-4">
+                    Professional non-destructive video timeline editor. Trim clips, split, auto-split, control playback speed, add royalty-free background audio, insert typewriter/fade text overlays, and export via Media3 rendering engine.
+                </p>
+            </div>
+            <ul class="space-y-1.5 text-xs font-semibold text-slate-300 border-t border-slate-800/80 pt-3">
+                <li class="flex items-center gap-2"><i class="fas fa-check text-purple-400 text-[10px]"></i> Timeline Clip Merging, Trimming, Splitting & Speed Control</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-purple-400 text-[10px]"></i> Typewriter & Fade Animated Text Overlays with Custom Fonts</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-purple-400 text-[10px]"></i> Royalty-Free Music Importer & Audio Redactor (Muter)</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-purple-400 text-[10px]"></i> Video Aspect Ratio Presets & Video Tamper / Deepfake Inspection</li>
+            </ul>
+        </div>
+
+        <!-- 4. Stealth Calculator Disguise -->
         <div id="stealth" data-cat="security" class="feature-card feature-box p-6 rounded-2xl flex flex-col justify-between">
             <div>
                 <div class="w-11 h-11 bg-indigo-500/10 text-indigo-400 rounded-xl flex items-center justify-center mb-4 text-xl border border-indigo-500/20">
@@ -249,53 +276,53 @@
                 </div>
                 <h3 class="text-xl font-bold mb-2 text-white">Calculator Stealth & Decoy Vault</h3>
                 <p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-4">
-                    Disguise Vault as a fully functional calculator on your home screen. Access your vault by entering your secret PIN math sequence (e.g., 123+456=). Set up Decoy Vaults with dummy records for plausible deniability.
+                    Disguise Vault as a fully functional calculator on your home launcher screen. Access your vault by entering your secret PIN math equation sequence (e.g., 123+456=). Set up Decoy Vaults with dummy records for plausible deniability under duress.
                 </p>
             </div>
             <ul class="space-y-1.5 text-xs font-semibold text-slate-300 border-t border-slate-800/80 pt-3">
                 <li class="flex items-center gap-2"><i class="fas fa-check text-indigo-400 text-[10px]"></i> Secret PIN Equation Keypad Entry</li>
                 <li class="flex items-center gap-2"><i class="fas fa-check text-indigo-400 text-[10px]"></i> Decoy Vault with Secondary Fake Master Password</li>
-                <li class="flex items-center gap-2"><i class="fas fa-check text-indigo-400 text-[10px]"></i> Disguise App Icon & Functional Calculator Keypad</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-indigo-400 text-[10px]"></i> Disguise App Launcher Icon & Working Math Keypad</li>
             </ul>
         </div>
 
-        <!-- 4. Passwords & System Autofill -->
+        <!-- 5. Passwords, 2FA & System Autofill -->
         <div id="passwords" data-cat="passwords" class="feature-card feature-box p-6 rounded-2xl flex flex-col justify-between">
             <div>
                 <div class="w-11 h-11 bg-emerald-500/10 text-emerald-400 rounded-xl flex items-center justify-center mb-4 text-xl border border-emerald-500/20">
                     <i class="fas fa-key"></i>
                 </div>
-                <h3 class="text-xl font-bold mb-2 text-white">Password Manager & System Autofill</h3>
+                <h3 class="text-xl font-bold mb-2 text-white">Password Manager, 2FA & System Autofill</h3>
                 <p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-4">
-                    Store passwords, credit cards, bank accounts, notes, identities, and WiFi credentials. Features 1-Tap Pinned Items on Home dashboard, native Android Autofill Service, built-in 2FA/TOTP authenticator, and 30s clipboard auto-clear.
+                    Store logins, credit cards, bank accounts, notes, identities, and WiFi credentials. Features native Android Autofill Service, built-in 2FA/TOTP authenticator generator with live timer, 1-tap pinned dashboard items, and 30s clipboard auto-clear.
                 </p>
             </div>
             <ul class="space-y-1.5 text-xs font-semibold text-slate-300 border-t border-slate-800/80 pt-3">
-                <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-400 text-[10px]"></i> 1-Tap Pinned Items on Home Dashboard</li>
-                <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-400 text-[10px]"></i> System Autofill & Save Offer Toggles</li>
-                <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-400 text-[10px]"></i> Built-in 2FA / TOTP Authenticator Generator</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-400 text-[10px]"></i> System Autofill & Save Offer Prompt Toggles</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-400 text-[10px]"></i> Built-in 2FA / TOTP Authenticator Generator with Live Timer</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-400 text-[10px]"></i> 1-Tap Pinned Items on Home Dashboard & 30s Auto-Clear</li>
             </ul>
         </div>
 
-        <!-- 5. Dashboard Layouts & 5 Custom Themes -->
+        <!-- 6. Dashboard Layouts & 6 Color Themes -->
         <div id="layouts-themes" data-cat="dashboards" class="feature-card feature-box p-6 rounded-2xl flex flex-col justify-between">
             <div>
                 <div class="w-11 h-11 bg-pink-500/10 text-pink-400 rounded-xl flex items-center justify-center mb-4 text-xl border border-pink-500/20">
                     <i class="fas fa-palette"></i>
                 </div>
-                <h3 class="text-xl font-bold mb-2 text-white">Home Dashboard & 5 Color Themes</h3>
+                <h3 class="text-xl font-bold mb-2 text-white">Home Dashboards & 6 Color Themes</h3>
                 <p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-4">
-                    Feature-rich Home dashboard with Category Grid cards (Cards, Passwords, Notes, Identifications) and custom linear background artwork. Switch between 5 Themes (Executive Teal, Electric Violet, Midnight Rose, Nordic Frost, Crisp White) and 4 icon shapes.
+                    Customizable Home dashboard with Category Grid cards and custom background artwork. Switch between 6 Themes (Executive Teal, Modern Violet, Midnight Rose, Solar Amber, Cyber Emerald, Glass Frost), Crisp White mode, 4 icon shapes, and Metro Tiles layout.
                 </p>
             </div>
             <ul class="space-y-1.5 text-xs font-semibold text-slate-300 border-t border-slate-800/80 pt-3">
-                <li class="flex items-center gap-2"><i class="fas fa-check text-pink-400 text-[10px]"></i> Crisp White Theme (Pure white canvas & high-contrast navy text)</li>
-                <li class="flex items-center gap-2"><i class="fas fa-check text-pink-400 text-[10px]"></i> Executive Teal, Electric Violet, Midnight Rose, Nordic Frost</li>
-                <li class="flex items-center gap-2"><i class="fas fa-check text-pink-400 text-[10px]"></i> Icon Shapes: Squircle, Rounded, Square, Circular</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-pink-400 text-[10px]"></i> 6 Color Themes: Executive Teal, Modern, Midnight Rose, Solar Amber, Cyber Emerald, Glass Frost</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-pink-400 text-[10px]"></i> Crisp White Canvas Mode & 4 Icon Shapes (Squircle, Circle, Square, Rounded)</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-pink-400 text-[10px]"></i> 2 Dashboard Layout Modes: Default Grid & Metro Tiles</li>
             </ul>
         </div>
 
-        <!-- 6. Intruder Selfie & Anti-Snoop Security -->
+        <!-- 7. Intruder Selfie & Anti-Snoop Security -->
         <div data-cat="security" class="feature-card feature-box p-6 rounded-2xl flex flex-col justify-between">
             <div>
                 <div class="w-11 h-11 bg-red-500/10 text-red-400 rounded-xl flex items-center justify-center mb-4 text-xl border border-red-500/20">
@@ -303,7 +330,7 @@
                 </div>
                 <h3 class="text-xl font-bold mb-2 text-white">Intruder Selfie & Security Radar</h3>
                 <p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-4">
-                    Catches snoopers red-handed with silent front-camera selfies on 3 failed unlock attempts. Includes Screenshot Protection, Lock on Background, 12-Word Master Key Recovery Phrase, and real-time password health radar audits.
+                    Catches snoopers red-handed with silent front-camera selfies on 3 failed unlock attempts. Includes Screenshot Protection, Lock on Background, 12-Word Master Key Recovery Phrase (BIP39 Mnemonic), and real-time password health radar audits.
                 </p>
             </div>
             <ul class="space-y-1.5 text-xs font-semibold text-slate-300 border-t border-slate-800/80 pt-3">
@@ -313,7 +340,7 @@
             </ul>
         </div>
 
-        <!-- 7. Private On-Device AI & Speech Reader -->
+        <!-- 8. Private On-Device AI & Speech Reader -->
         <div id="ai-assistant" data-cat="ai" class="feature-card feature-box p-6 rounded-2xl flex flex-col justify-between">
             <div>
                 <div class="w-11 h-11 bg-purple-500/10 text-purple-400 rounded-xl flex items-center justify-center mb-4 text-xl border border-purple-500/20">
@@ -321,7 +348,7 @@
                 </div>
                 <h3 class="text-xl font-bold mb-2 text-white">Private On-Device AI & Speech Reader</h3>
                 <p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-4">
-                    Chat with your vault completely offline. Select custom LLM model files (`.bin` / `.litertlm` for MediaPipe, e.g., Gemma 2B or Phi-2) or use standard AI. Includes AI Speech (text-to-speech with clean spoken Markdown formatting).
+                    Chat with your vault completely offline. Select custom LLM model files (`.bin` / `.litertlm` for MediaPipe, e.g., Gemma 2B or Phi-2) or use standard AI. Includes AI Speech (text-to-speech with clean spoken Markdown formatting) and RAG document search.
                 </p>
             </div>
             <ul class="space-y-1.5 text-xs font-semibold text-slate-300 border-t border-slate-800/80 pt-3">
@@ -331,43 +358,43 @@
             </ul>
         </div>
 
-        <!-- 8. ID Card Scanner & Document Suite -->
-        <div data-cat="scanner" class="feature-card feature-box p-6 rounded-2xl flex flex-col justify-between">
+        <!-- 9. ID Card Scanner & Document Suite -->
+        <div id="id-scanner" data-cat="scanner" class="feature-card feature-box p-6 rounded-2xl flex flex-col justify-between">
             <div>
                 <div class="w-11 h-11 bg-cyan-500/10 text-cyan-400 rounded-xl flex items-center justify-center mb-4 text-xl border border-cyan-500/20">
                     <i class="fas fa-id-card"></i>
                 </div>
-                <h3 class="text-xl font-bold mb-2 text-white">ID Card Scanner & Document Suite</h3>
+                <h3 class="text-xl font-bold mb-2 text-white">ID Card Scanner & Passport Suite</h3>
                 <p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-4">
                     Scan passports, driver's licenses, and identity cards via ML Kit document scanner. Vault automatically aligns and merges front & back card photos into a single printable A4 document with expiry alerts.
                 </p>
             </div>
             <ul class="space-y-1.5 text-xs font-semibold text-slate-300 border-t border-slate-800/80 pt-3">
-                <li class="flex items-center gap-2"><i class="fas fa-check text-cyan-400 text-[10px]"></i> Front & Back Scan Auto-Merge to A4</li>
-                <li class="flex items-center gap-2"><i class="fas fa-check text-cyan-400 text-[10px]"></i> ML Kit Document Scanner & Text Recognition</li>
-                <li class="flex items-center gap-2"><i class="fas fa-check text-cyan-400 text-[10px]"></i> Document Expiry Alerts & Unified ID Cards</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-cyan-400 text-[10px]"></i> Front & Back Scan Auto-Merge to Printable A4 Sheet</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-cyan-400 text-[10px]"></i> ML Kit Document Scanner & Text Recognition (OCR)</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-cyan-400 text-[10px]"></i> Official Passport & Stamp Size Photo Generator</li>
             </ul>
         </div>
 
-        <!-- 9. Video Tools Suite & Collages -->
+        <!-- 10. Photo Collage Builder & Image Editor -->
         <div data-cat="media" class="feature-card feature-box p-6 rounded-2xl flex flex-col justify-between">
             <div>
                 <div class="w-11 h-11 bg-amber-500/10 text-amber-400 rounded-xl flex items-center justify-center mb-4 text-xl border border-amber-500/20">
                     <i class="fas fa-wand-magic-sparkles"></i>
                 </div>
-                <h3 class="text-xl font-bold mb-2 text-white">Video Tools, Collages & Storyboards</h3>
+                <h3 class="text-xl font-bold mb-2 text-white">Photo Collages & Image Editor</h3>
                 <p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-4">
-                    Edit videos in Timeline Video Editor (trim, split, reorder, adjust speed, add music), Remove Audio Track, check Video Tamper/Deepfakes, create Photo Collages (up to 9 photos), and Milestone Storyboards.
+                    Create photo collages (up to 9 photos) with customizable grid spacing, borders, and corner radius. Use Vault Image Editor to crop with preset ratios, apply decorative frames, adjust brightness/contrast, add stickers, and draw.
                 </p>
             </div>
             <ul class="space-y-1.5 text-xs font-semibold text-slate-300 border-t border-slate-800/80 pt-3">
-                <li class="flex items-center gap-2"><i class="fas fa-check text-amber-400 text-[10px]"></i> Timeline Video Editor, Trimmer & Audio Muter</li>
-                <li class="flex items-center gap-2"><i class="fas fa-check text-amber-400 text-[10px]"></i> Video Deepfake / Tamper Inspection</li>
-                <li class="flex items-center gap-2"><i class="fas fa-check text-amber-400 text-[10px]"></i> Photo Collage Maker & Milestone Storyboards</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-amber-400 text-[10px]"></i> Photo Collage Builder (Up to 9 Photos) with Grid Layouts</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-amber-400 text-[10px]"></i> Image Editor Crop, Filters, Contrast & Decorative Frames</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-amber-400 text-[10px]"></i> Milestone Storyboards & Memory Highlights</li>
             </ul>
         </div>
 
-        <!-- 10. Storage Explorer & Duplicate Cleaner -->
+        <!-- 11. Storage Explorer & Duplicate Cleaner -->
         <div data-cat="data" class="feature-card feature-box p-6 rounded-2xl flex flex-col justify-between">
             <div>
                 <div class="w-11 h-11 bg-teal-500/10 text-teal-400 rounded-xl flex items-center justify-center mb-4 text-xl border border-teal-500/20">
@@ -382,10 +409,11 @@
                 <li class="flex items-center gap-2"><i class="fas fa-check text-teal-400 text-[10px]"></i> Perceptual Hashing (pHash) Duplicate Cleaner</li>
                 <li class="flex items-center gap-2"><i class="fas fa-check text-teal-400 text-[10px]"></i> Storage Explorer Disk & Category Breakdown</li>
                 <li class="flex items-center gap-2"><i class="fas fa-check text-teal-400 text-[10px]"></i> AutoScan Folders for Automated Encrypted Import</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-teal-400 text-[10px]"></i> Recycle Bin Trash with Auto-Clean (1 to 90 Days)</li>
             </ul>
         </div>
 
-        <!-- 11. Encrypted Backups & Export ZIP -->
+        <!-- 12. Encrypted Backups & Export ZIP -->
         <div data-cat="data" class="feature-card feature-box p-6 rounded-2xl flex flex-col justify-between">
             <div>
                 <div class="w-11 h-11 bg-blue-500/10 text-blue-400 rounded-xl flex items-center justify-center mb-4 text-xl border border-blue-500/20">
@@ -403,21 +431,39 @@
             </ul>
         </div>
 
-        <!-- 12. Multiple Profiles & Passport Photo Suite -->
-        <div data-cat="data" class="feature-card feature-box p-6 rounded-2xl flex flex-col justify-between">
+        <!-- 13. Multiple Profiles & Account Isolation -->
+        <div data-cat="dashboards" class="feature-card feature-box p-6 rounded-2xl flex flex-col justify-between">
             <div>
                 <div class="w-11 h-11 bg-violet-500/10 text-violet-400 rounded-xl flex items-center justify-center mb-4 text-xl border border-violet-500/20">
                     <i class="fas fa-users-gear"></i>
                 </div>
-                <h3 class="text-xl font-bold mb-2 text-white">Multiple Profiles & Passport Photo Tools</h3>
+                <h3 class="text-xl font-bold mb-2 text-white">Multiple Profiles & Vault Isolation</h3>
                 <p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-4">
-                    Isolate personal, work, and family vaults with up to 10 independent profiles. Assign custom profile photos with circular crop and generate formatted Passport and Stamp size photos for official applications.
+                    Isolate personal, work, and family vaults with up to 10 independent profiles. Assign custom profile photos with circular cropping tool and switch instantly from the home dashboard.
                 </p>
             </div>
             <ul class="space-y-1.5 text-xs font-semibold text-slate-300 border-t border-slate-800/80 pt-3">
                 <li class="flex items-center gap-2"><i class="fas fa-check text-violet-400 text-[10px]"></i> Up to 10 Independent Isolated Profiles</li>
                 <li class="flex items-center gap-2"><i class="fas fa-check text-violet-400 text-[10px]"></i> Custom Profile Avatars with Circular Cropping</li>
-                <li class="flex items-center gap-2"><i class="fas fa-check text-violet-400 text-[10px]"></i> Official Passport & Stamp Size Photo Generator</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-violet-400 text-[10px]"></i> 1-Tap Profile Switcher on Home Header</li>
+            </ul>
+        </div>
+
+        <!-- 14. Camera QR & Barcode Scanner -->
+        <div data-cat="scanner" class="feature-card feature-box p-6 rounded-2xl flex flex-col justify-between">
+            <div>
+                <div class="w-11 h-11 bg-emerald-500/10 text-emerald-400 rounded-xl flex items-center justify-center mb-4 text-xl border border-emerald-500/20">
+                    <i class="fas fa-qrcode"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2 text-white">Camera QR & Barcode Scanner</h3>
+                <p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-4">
+                    Scan 2FA TOTP setup codes, credentials, and text directly using camera scanner. Automatically parses scanned QR codes and imports credentials into your encrypted vault.
+                </p>
+            </div>
+            <ul class="space-y-1.5 text-xs font-semibold text-slate-300 border-t border-slate-800/80 pt-3">
+                <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-400 text-[10px]"></i> Instant Camera 2FA TOTP Setup Code Reader</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-400 text-[10px]"></i> Direct Vault Item Creation from QR & Barcode Scans</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-400 text-[10px]"></i> Built-in QR Code Generator for Secure Sharing</li>
             </ul>
         </div>
 
@@ -499,37 +545,37 @@
             <i class="fas fa-video-slash text-xl sm:text-2xl text-rose-400"></i>
             <span class="text-xs font-bold text-slate-200">AI Video Face Blur</span>
         </div>
-        <div class="p-3.5 sm:p-4 rounded-xl bg-slate-800/30 border border-slate-700/40 flex flex-col items-center gap-2 hover:border-blue-500/50 transition-colors text-center">
+        <div class="p-3.5 sm:p-4 rounded-xl bg-slate-800/30 border border-slate-700/40 flex flex-col items-center gap-2 hover:border-purple-500/50 transition-colors text-center">
+            <i class="fas fa-film text-xl sm:text-2xl text-purple-400"></i>
+            <span class="text-xs font-bold text-slate-200">Timeline Video Editor</span>
+        </div>
+        <div class="p-3.5 sm:p-4 rounded-xl bg-slate-800/30 border border-slate-700/40 flex flex-col items-center gap-2 hover:border-emerald-500/50 transition-colors text-center">
             <i class="fas fa-key text-xl sm:text-2xl text-emerald-400"></i>
             <span class="text-xs font-bold text-slate-200">Passwords</span>
         </div>
-        <div class="p-3.5 sm:p-4 rounded-xl bg-slate-800/30 border border-slate-700/40 flex flex-col items-center gap-2 hover:border-blue-500/50 transition-colors text-center">
+        <div class="p-3.5 sm:p-4 rounded-xl bg-slate-800/30 border border-slate-700/40 flex flex-col items-center gap-2 hover:border-purple-500/50 transition-colors text-center">
             <i class="fas fa-credit-card text-xl sm:text-2xl text-purple-400"></i>
             <span class="text-xs font-bold text-slate-200">Payment Cards</span>
         </div>
-        <div class="p-3.5 sm:p-4 rounded-xl bg-slate-800/30 border border-slate-700/40 flex flex-col items-center gap-2 hover:border-blue-500/50 transition-colors text-center">
+        <div class="p-3.5 sm:p-4 rounded-xl bg-slate-800/30 border border-slate-700/40 flex flex-col items-center gap-2 hover:border-rose-500/50 transition-colors text-center">
             <i class="fas fa-shield-halved text-xl sm:text-2xl text-rose-400"></i>
             <span class="text-xs font-bold text-slate-200">2FA / TOTP</span>
         </div>
-        <div class="p-3.5 sm:p-4 rounded-xl bg-slate-800/30 border border-slate-700/40 flex flex-col items-center gap-2 hover:border-blue-500/50 transition-colors text-center">
+        <div class="p-3.5 sm:p-4 rounded-xl bg-slate-800/30 border border-slate-700/40 flex flex-col items-center gap-2 hover:border-cyan-500/50 transition-colors text-center">
             <i class="fas fa-id-card text-xl sm:text-2xl text-cyan-400"></i>
             <span class="text-xs font-bold text-slate-200">ID Cards & Passports</span>
         </div>
-        <div class="p-3.5 sm:p-4 rounded-xl bg-slate-800/30 border border-slate-700/40 flex flex-col items-center gap-2 hover:border-blue-500/50 transition-colors text-center">
+        <div class="p-3.5 sm:p-4 rounded-xl bg-slate-800/30 border border-slate-700/40 flex flex-col items-center gap-2 hover:border-amber-500/50 transition-colors text-center">
             <i class="fas fa-building-columns text-xl sm:text-2xl text-amber-400"></i>
             <span class="text-xs font-bold text-slate-200">Bank Accounts</span>
         </div>
-        <div class="p-3.5 sm:p-4 rounded-xl bg-slate-800/30 border border-slate-700/40 flex flex-col items-center gap-2 hover:border-blue-500/50 transition-colors text-center">
+        <div class="p-3.5 sm:p-4 rounded-xl bg-slate-800/30 border border-slate-700/40 flex flex-col items-center gap-2 hover:border-teal-500/50 transition-colors text-center">
             <i class="fas fa-note-sticky text-xl sm:text-2xl text-teal-400"></i>
             <span class="text-xs font-bold text-slate-200">Secure Notes</span>
         </div>
-        <div class="p-3.5 sm:p-4 rounded-xl bg-slate-800/30 border border-slate-700/40 flex flex-col items-center gap-2 hover:border-blue-500/50 transition-colors text-center">
+        <div class="p-3.5 sm:p-4 rounded-xl bg-slate-800/30 border border-slate-700/40 flex flex-col items-center gap-2 hover:border-pink-500/50 transition-colors text-center">
             <i class="fas fa-wifi text-xl sm:text-2xl text-pink-400"></i>
             <span class="text-xs font-bold text-slate-200">WiFi Credentials</span>
-        </div>
-        <div class="p-3.5 sm:p-4 rounded-xl bg-slate-800/30 border border-slate-700/40 flex flex-col items-center gap-2 hover:border-blue-500/50 transition-colors text-center">
-            <i class="fas fa-map-location-dot text-xl sm:text-2xl text-sky-400"></i>
-            <span class="text-xs font-bold text-slate-200">Addresses & Contacts</span>
         </div>
     </div>
 </section>
@@ -567,7 +613,7 @@
                         <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-purple-500/10 text-purple-400 flex items-center justify-center shrink-0 mt-0.5 text-xs sm:text-sm"><i class="fas fa-microchip"></i></div>
                         <div>
                             <h4 class="font-bold text-white text-xs sm:text-sm">100% On-Device AI Execution</h4>
-                            <p class="text-[10px] sm:text-[11px] text-slate-400">Hardware-accelerated AI video blur, OCR, and offline MediaPipe LLMs in RAM.</p>
+                            <p class="text-[10px] sm:text-[11px] text-slate-400">Hardware-accelerated AI video blur, timeline editor, OCR, and offline MediaPipe LLMs in RAM.</p>
                         </div>
                     </div>
                 </div>
@@ -577,7 +623,7 @@
             <div class="bg-slate-900/90 p-4 sm:p-6 rounded-2xl border border-slate-800 shadow-xl backdrop-blur-xl">
                 <div class="text-center mb-4 pb-3 border-b border-slate-800">
                     <h3 class="text-base sm:text-lg font-extrabold text-white tracking-tight">Cloud Apps vs. Vault Air-Gapped</h3>
-                    <p class="text-[10px] text-slate-400 mt-0.5">Security comparison matrix</p>
+                    <p class="text-[10px] text-slate-400 mt-0.5">Security & Feature comparison matrix</p>
                 </div>
 
                 <div class="grid grid-cols-12 gap-1.5 text-[9px] sm:text-[10px] font-extrabold uppercase tracking-wider text-slate-400 pb-2.5 border-b border-slate-800/80 px-2">
@@ -618,6 +664,16 @@
                     </div>
 
                     <div class="grid grid-cols-12 gap-1.5 py-2.5 px-2 items-center hover:bg-slate-800/30 rounded-lg transition-colors">
+                        <div class="col-span-6 text-left text-slate-300">Timeline Video Editor</div>
+                        <div class="col-span-3 text-center text-slate-500 font-bold flex items-center justify-center gap-1">
+                            <i class="fas fa-minus text-[10px]"></i> <span class="text-[9px] sm:text-[10px]">NO</span>
+                        </div>
+                        <div class="col-span-3 text-right text-emerald-400 font-bold flex items-center justify-end gap-1">
+                            <i class="fas fa-film text-[10px]"></i> <span class="text-[9px] sm:text-[10px]">YES</span>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-12 gap-1.5 py-2.5 px-2 items-center hover:bg-slate-800/30 rounded-lg transition-colors">
                         <div class="col-span-6 text-left text-slate-300">Calculator Stealth Disguise</div>
                         <div class="col-span-3 text-center text-slate-500 font-bold flex items-center justify-center gap-1">
                             <i class="fas fa-minus text-[10px]"></i> <span class="text-[9px] sm:text-[10px]">NO</span>
@@ -644,6 +700,16 @@
                         </div>
                         <div class="col-span-3 text-right text-emerald-400 font-bold flex items-center justify-end gap-1">
                             <i class="fas fa-brain text-[10px]"></i> <span class="text-[9px] sm:text-[10px]">YES</span>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-12 gap-1.5 py-2.5 px-2 items-center hover:bg-slate-800/30 rounded-lg transition-colors">
+                        <div class="col-span-6 text-left text-slate-300">Up to 10 Profiles</div>
+                        <div class="col-span-3 text-center text-slate-500 font-bold flex items-center justify-center gap-1">
+                            <i class="fas fa-minus text-[10px]"></i> <span class="text-[9px] sm:text-[10px]">NO</span>
+                        </div>
+                        <div class="col-span-3 text-right text-emerald-400 font-bold flex items-center justify-end gap-1">
+                            <i class="fas fa-users text-[10px]"></i> <span class="text-[9px] sm:text-[10px]">YES</span>
                         </div>
                     </div>
 
@@ -676,7 +742,7 @@
                 <span class="transition group-open:rotate-180 text-blue-400 text-xs shrink-0 ml-2"><i class="fas fa-chevron-down"></i></span>
             </summary>
             <p class="mt-2.5 sm:mt-3 text-slate-400 text-xs sm:text-sm leading-relaxed">
-                In <strong>Settings > Security > Stealth Mode</strong>, turning on disguise replaces Vault's launcher icon and UI with a standard working calculator. To unlock, simply type your secret PIN sequence (e.g. 123+456) on the calculator keypad and press '='.
+                In <strong>Settings > Security > Stealth Mode</strong>, turning on disguise replaces Vault's launcher icon and UI with a standard working calculator. To unlock, simply type your secret PIN equation sequence (e.g. 123+456) on the calculator keypad and press '='.
             </p>
         </details>
 
@@ -686,7 +752,7 @@
                 <span class="transition group-open:rotate-180 text-blue-400 text-xs shrink-0 ml-2"><i class="fas fa-chevron-down"></i></span>
             </summary>
             <p class="mt-2.5 sm:mt-3 text-slate-400 text-xs sm:text-sm leading-relaxed">
-                Enabled in <strong>Settings > Security > Decoy Vault</strong>, it creates a secondary fake vault with its own master password. If forced to unlock your phone, entering your decoy password displays harmless dummy records while leaving your true personal vault completely hidden.
+                Enabled in <strong>Settings > Security > Decoy Vault</strong>, it creates a secondary fake vault with its own master password. If forced to unlock your phone under duress, entering your decoy password displays harmless dummy records while leaving your true personal vault completely hidden.
             </p>
         </details>
 
@@ -706,7 +772,27 @@
                 <span class="transition group-open:rotate-180 text-blue-400 text-xs shrink-0 ml-2"><i class="fas fa-chevron-down"></i></span>
             </summary>
             <p class="mt-2.5 sm:mt-3 text-slate-400 text-xs sm:text-sm leading-relaxed">
-                In <strong>Settings > AI & Automation</strong>, you can select offline converted model files (`.bin` or `.litertlm` like Gemma 2B or Phi-2) for MediaPipe LLM Inference. All model execution occurs in phone RAM without transmitting data online.
+                In <strong>Settings > AI & Automation</strong>, you can select offline converted model files (`.bin` or `.litertlm` like Gemma 2B or Phi-2) for MediaPipe LLM Inference. All model execution occurs in phone RAM without transmitting any data online.
+            </p>
+        </details>
+
+        <details class="group bg-slate-900/60 p-4 sm:p-5 rounded-xl border border-slate-800 [&_summary::-webkit-details-marker]:hidden cursor-pointer">
+            <summary class="flex items-center justify-between font-bold text-white text-xs sm:text-base">
+                <span>How do Timeline Video Editing and AI Video Blur work?</span>
+                <span class="transition group-open:rotate-180 text-blue-400 text-xs shrink-0 ml-2"><i class="fas fa-chevron-down"></i></span>
+            </summary>
+            <p class="mt-2.5 sm:mt-3 text-slate-400 text-xs sm:text-sm leading-relaxed">
+                In <strong>Tools Hub > Video Editor & Merger</strong> or <strong>AI Video Face Blur</strong>, Vault uses hardware GPU encoding (~85x speedup) to non-destructively trim clips, merge multi-clip timelines, add audio, render typewriter/fade text overlays, and automatically anonymize faces across all video camera rotations (0°, 90°, 180°, 270°).
+            </p>
+        </details>
+
+        <details class="group bg-slate-900/60 p-4 sm:p-5 rounded-xl border border-slate-800 [&_summary::-webkit-details-marker]:hidden cursor-pointer">
+            <summary class="flex items-center justify-between font-bold text-white text-xs sm:text-base">
+                <span>How do ID Card Scanning & A4 Auto-Merge work?</span>
+                <span class="transition group-open:rotate-180 text-blue-400 text-xs shrink-0 ml-2"><i class="fas fa-chevron-down"></i></span>
+            </summary>
+            <p class="mt-2.5 sm:mt-3 text-slate-400 text-xs sm:text-sm leading-relaxed">
+                Using <strong>Tools Hub > ID Card Scanner</strong>, ML Kit automatically detects document borders for front and back sides of driver's licenses or identity cards. Vault aligns both sides into a clean, printable single-page A4 document format with expiry alert tracking.
             </p>
         </details>
 
@@ -746,7 +832,7 @@
             </h2>
 
             <p class="text-slate-300 max-w-xl mx-auto mb-6 text-xs sm:text-sm leading-relaxed">
-                Download <strong class="text-white">Vault: Photo & Password Guard</strong> free on Google Play. Enjoy calculator disguise, encrypted photo gallery, AI video face blur, system autofill, and offline local AI.
+                Download <strong class="text-white">Vault: Photo & Password Guard</strong> free on Google Play. Enjoy calculator disguise, encrypted gallery, AI video face blur, timeline video editor, system autofill, ID scanner, and offline local AI.
             </p>
 
             <div class="flex justify-center items-center">
@@ -793,12 +879,16 @@
 
 <!-- Interactive Category Filter Script -->
 <script>
-    function filterFeatures(category) {
+    function filterFeatures(category, btnElement) {
         const cards = document.querySelectorAll('.feature-card');
         const buttons = document.querySelectorAll('.tab-btn');
 
         buttons.forEach(btn => btn.classList.remove('active'));
-        event.currentTarget.classList.add('active');
+        if (btnElement) {
+            btnElement.classList.add('active');
+        } else if (window.event && window.event.currentTarget) {
+            window.event.currentTarget.classList.add('active');
+        }
 
         cards.forEach(card => {
             if (category === 'all' || card.getAttribute('data-cat') === category) {
