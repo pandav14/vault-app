@@ -94,5 +94,13 @@
     "category": "Premium & Support",
     "content": "Unlock the full power of Vault with a 1-time lifetime Premium upgrade:\n\n• Unlimited Items & Media: Store unlimited passwords, cards, notes, photos, and media without restrictions.\n• 10 Isolated Profiles: Create up to 10 independent vaults (Free limit: 2).\n• Bento Grid & Dual-Hub Layouts: Access high-density Bento Grid and Dual-Hub home screen layouts.\n• Stealth Disguise & Decoy Vault: Disguise icon as a Calculator and create fake decoy vaults.\n• Intruder Selfie Alerts: Front-camera photo capture on failed login attempts.\n• Custom AI LLMs: Plug in custom offline LLM models (`.bin` or `.litertlm`).",
     "keywords": ["premium", "benefits", "unlimited", "upgrade", "calculator disguise", "decoy", "intruder selfie"]
+  },
+  {
+    "id": "private_incognito_browser",
+    "title": "Private Browser & Direct Vault Downloader",
+    "icon": "Globe",
+    "category": "Media Privacy",
+    "content": "Browse the web with total anonymity and download files directly into your encrypted vault:\n\n• Zero-Trace Incognito Browsing: Browsing history, cookies, form data, and cache are strictly temporary and erased the moment you close browser tabs or switch away.\n• Direct Vault Stream Download: Photos, videos, and documents downloaded from web links bypass public device folders (Downloads, Gallery, DCIM) and stream straight into encrypted AES-256 vault storage.\n• Built-in Media Sniffer: Automatically detects downloadable video and image streams on web pages, showing a 1-tap 'Save to Vault' button.\n• Ad & Tracker Blocker: Built-in script and pop-up blocking keeps browsing fast, clean, and private without telemetry.",
+    "keywords": ["browser", "incognito", "private browser", "direct download", "vault download", "no public storage", "bypass gallery", "web downloader", "stream to vault", "zero trace"]
   }
 ]

@@ -41,6 +41,7 @@
         <!-- Desktop Navigation Links -->
         <div class="hidden lg:flex items-center gap-5 text-xs font-semibold text-slate-300 overflow-x-auto py-1 no-scrollbar">
             <a href="#photo-vault" class="hover:text-blue-400 transition-colors whitespace-nowrap flex items-center gap-1.5"><i class="fas fa-images text-blue-400"></i>Photo Vault</a>
+            <a href="#private-browser" class="hover:text-blue-400 transition-colors whitespace-nowrap flex items-center gap-1.5"><i class="fas fa-globe text-cyan-400"></i>Private Browser</a>
             <a href="#video-blur" class="hover:text-blue-400 transition-colors whitespace-nowrap flex items-center gap-1.5"><i class="fas fa-video-slash text-rose-400"></i>AI Video Blur</a>
             <a href="#video-editor" class="hover:text-blue-400 transition-colors whitespace-nowrap flex items-center gap-1.5"><i class="fas fa-film text-purple-400"></i>Video Editor</a>
             <a href="#passwords" class="hover:text-blue-400 transition-colors whitespace-nowrap flex items-center gap-1.5"><i class="fas fa-key text-emerald-400"></i>Autofill & 2FA</a>
@@ -70,6 +71,8 @@
     <!-- Mobile Horizontal Quick Shortcuts Bar -->
     <div class="lg:hidden flex items-center gap-3.5 px-4 py-2 border-t border-slate-800/60 overflow-x-auto no-scrollbar text-[11px] font-bold text-slate-300 touch-scroll">
         <a href="#photo-vault" class="hover:text-blue-400 whitespace-nowrap flex items-center gap-1"><i class="fas fa-images text-blue-400 text-[10px]"></i>Vault</a>
+        <span class="text-slate-800">•</span>
+        <a href="#private-browser" class="hover:text-blue-400 whitespace-nowrap flex items-center gap-1"><i class="fas fa-globe text-cyan-400 text-[10px]"></i>Browser</a>
         <span class="text-slate-800">•</span>
         <a href="#video-blur" class="hover:text-blue-400 whitespace-nowrap flex items-center gap-1"><i class="fas fa-video-slash text-rose-400 text-[10px]"></i>AI Blur</a>
         <span class="text-slate-800">•</span>
@@ -213,6 +216,9 @@
             </button>
             <button onclick="switchShowcase('stealth', this)" class="showcase-tab px-4 py-2.5 rounded-xl text-xs font-bold border border-slate-800 bg-slate-950/60 text-slate-400 hover:text-indigo-300 transition-all flex items-center gap-2 whitespace-nowrap shrink-0">
                 <i class="fas fa-calculator text-indigo-400"></i> Calculator Stealth
+            </button>
+            <button onclick="switchShowcase('browser', this)" class="showcase-tab px-4 py-2.5 rounded-xl text-xs font-bold border border-slate-800 bg-slate-950/60 text-slate-400 hover:text-cyan-300 transition-all flex items-center gap-2 whitespace-nowrap shrink-0">
+                <i class="fas fa-globe text-cyan-400"></i> Private Browser & Direct Download
             </button>
         </div>
 
@@ -440,12 +446,70 @@
                 </div>
             </div>
         </div>
+
+        <!-- 6. Showcase: Private Incognito Browser & Direct Vault Download -->
+        <div id="showcase-browser" class="showcase-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7 space-y-4">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-[10px] font-extrabold uppercase tracking-wider">
+                    <i class="fas fa-user-secret"></i> INCOGNITO & DIRECT VAULT ENCRYPTION
+                </div>
+                <h3 class="text-xl sm:text-3xl font-black text-white tracking-tight">Private Browser with Direct Encrypted Vault Download</h3>
+                <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                    Browse the web in 100% anonymous incognito mode without leaving search history, cookies, or web cache on your phone. Stream photos, videos, and media directly into your encrypted AES-256 Vault—completely bypassing public phone storage, public gallery apps, and system download folders.
+                </p>
+                <div class="grid grid-cols-2 gap-3 pt-2">
+                    <div class="p-3 rounded-xl bg-slate-950/60 border border-slate-800 flex items-center gap-2.5 text-xs text-slate-200 font-semibold">
+                        <i class="fas fa-cloud-arrow-down text-cyan-400"></i> Direct Vault Download Stream
+                    </div>
+                    <div class="p-3 rounded-xl bg-slate-950/60 border border-slate-800 flex items-center gap-2.5 text-xs text-slate-200 font-semibold">
+                        <i class="fas fa-eye-slash text-cyan-400"></i> Bypasses Public Storage & Gallery
+                    </div>
+                    <div class="p-3 rounded-xl bg-slate-950/60 border border-slate-800 flex items-center gap-2.5 text-xs text-slate-200 font-semibold">
+                        <i class="fas fa-shield-virus text-cyan-400"></i> Built-In Ad & Tracker Blocker
+                    </div>
+                    <div class="p-3 rounded-xl bg-slate-950/60 border border-slate-800 flex items-center gap-2.5 text-xs text-slate-200 font-semibold">
+                        <i class="fas fa-broom text-cyan-400"></i> Auto Session Purge on Exit
+                    </div>
+                </div>
+            </div>
+            <div class="lg:col-span-5">
+                <div class="p-5 rounded-2xl bg-gradient-to-b from-cyan-950/40 to-slate-950/80 border border-cyan-500/30 relative overflow-hidden shadow-xl">
+                    <div class="flex items-center justify-between border-b border-cyan-500/20 pb-3 mb-4">
+                        <span class="text-xs font-black text-cyan-300 tracking-wider">INCOGNITO VAULT STREAM</span>
+                        <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">AES-256</span>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="p-3 rounded-xl bg-slate-900/80 border border-slate-800 flex items-center justify-between">
+                            <div class="flex items-center gap-2 text-xs font-bold text-slate-200">
+                                <i class="fas fa-lock text-cyan-400 text-xs"></i>
+                                <span class="text-[11px] truncate max-w-[180px]">https://private.search/media</span>
+                            </div>
+                            <span class="text-[9px] font-extrabold uppercase px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Incognito</span>
+                        </div>
+                        <div class="p-3 rounded-xl bg-cyan-950/30 border border-cyan-500/30 space-y-2">
+                            <div class="flex items-center justify-between text-[11px] font-bold text-cyan-200">
+                                <span class="flex items-center gap-1.5"><i class="fas fa-download text-cyan-400"></i> video_clip_4k.mp4</span>
+                                <span class="text-[10px] text-cyan-300">100% Encrypted</span>
+                            </div>
+                            <div class="w-full bg-slate-900 h-2 rounded-full overflow-hidden border border-cyan-500/30">
+                                <div class="bg-gradient-to-r from-cyan-500 to-blue-500 h-full w-full rounded-full animate-pulse"></div>
+                            </div>
+                            <div class="flex items-center justify-between text-[9px] text-slate-400">
+                                <span class="text-emerald-400 font-semibold"><i class="fas fa-check-circle mr-1"></i>Saved to Vault (0 traces on phone)</span>
+                                <span>24.8 MB</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
 
     <!-- Interactive Horizontal Touch Scroll Filter Tabs -->
     <div class="flex items-center gap-2 mb-10 sm:mb-12 no-scrollbar overflow-x-auto pb-2 touch-scroll px-1">
         <button onclick="filterFeatures('all', this)" class="tab-btn active px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0">All Features</button>
         <button onclick="filterFeatures('media', this)" class="tab-btn px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0"><i class="fas fa-images mr-1.5 text-blue-400"></i>PhotoVault & Gallery</button>
+        <button onclick="filterFeatures('browser', this)" class="tab-btn px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0"><i class="fas fa-globe mr-1.5 text-cyan-400"></i>Private Incognito Browser</button>
         <button onclick="filterFeatures('videoblur', this)" class="tab-btn px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0"><i class="fas fa-video-slash mr-1.5 text-rose-400"></i>AI Video Face Blur</button>
         <button onclick="filterFeatures('videoeditor', this)" class="tab-btn px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0"><i class="fas fa-film mr-1.5 text-purple-400"></i>Timeline Video Editor</button>
         <button onclick="filterFeatures('security', this)" class="tab-btn px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold border border-slate-700 bg-slate-800/80 text-slate-300 transition-all whitespace-nowrap shrink-0"><i class="fas fa-shield-halved mr-1.5 text-indigo-400"></i>Security & Stealth</button>
@@ -480,6 +544,31 @@
                     <li class="flex items-center gap-2"><i class="fas fa-circle-check text-blue-400 text-xs shrink-0"></i> AES-256 GCM zero-knowledge encrypted local storage</li>
                     <li class="flex items-center gap-2"><i class="fas fa-circle-check text-blue-400 text-xs shrink-0"></i> Secret Snap (Encrypted camera capture directly to vault)</li>
                     <li class="flex items-center gap-2"><i class="fas fa-circle-check text-blue-400 text-xs shrink-0"></i> Scrub EXIF Metadata & Audio Playlist Slideshow</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Private Incognito Browser & Direct Vault Downloader -->
+        <div id="private-browser" data-cat="browser" class="feature-card bg-slate-900/60 border border-slate-800/90 rounded-2xl overflow-hidden flex flex-col justify-between hover:border-cyan-500/50 hover:shadow-[0_12px_30px_-10px_rgba(6,182,212,0.2)] transition-all duration-300">
+            <div class="h-1.5 w-full bg-gradient-to-r from-cyan-500 to-sky-500"></div>
+            <div class="p-6 flex flex-col h-full justify-between space-y-4">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 flex items-center justify-center text-lg">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <span class="px-2.5 py-0.5 rounded-full text-[9px] font-extrabold uppercase tracking-wider bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">DIRECT VAULT STREAM</span>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-white mb-2">Private Incognito Browser & Direct Vault Download</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">
+                        Incognito browser downloads photos, videos, and media directly into your encrypted vault without ever saving to public phone storage or public gallery.
+                    </p>
+                </div>
+                <ul class="space-y-2 text-xs font-semibold text-slate-300 border-t border-slate-800/80 pt-3">
+                    <li class="flex items-center gap-2"><i class="fas fa-circle-check text-cyan-400 text-xs shrink-0"></i> Direct-to-Vault Stream: Bypasses device Download & Gallery folders</li>
+                    <li class="flex items-center gap-2"><i class="fas fa-circle-check text-cyan-400 text-xs shrink-0"></i> 100% Zero-Trace Incognito: Purges history, cache & cookies on exit</li>
+                    <li class="flex items-center gap-2"><i class="fas fa-circle-check text-cyan-400 text-xs shrink-0"></i> Built-in Media Sniffer with 1-tap encrypted media downloader</li>
+                    <li class="flex items-center gap-2"><i class="fas fa-circle-check text-cyan-400 text-xs shrink-0"></i> Integrated Ad-Blocker, Anti-Tracking & Multi-Tab Protection</li>
                 </ul>
             </div>
         </div>
@@ -1026,6 +1115,16 @@
                     </div>
 
                     <div class="grid grid-cols-12 gap-1.5 py-2.5 px-2 items-center hover:bg-slate-800/30 rounded-lg transition-colors">
+                        <div class="col-span-6 text-left text-slate-300">Incognito Direct-to-Vault Downloader</div>
+                        <div class="col-span-3 text-center text-rose-400 font-bold flex items-center justify-center gap-1">
+                            <i class="fas fa-xmark text-[10px]"></i> <span class="text-[9px] sm:text-[10px]">NO</span>
+                        </div>
+                        <div class="col-span-3 text-right text-emerald-400 font-bold flex items-center justify-end gap-1">
+                            <i class="fas fa-globe text-[10px]"></i> <span class="text-[9px] sm:text-[10px]">YES</span>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-12 gap-1.5 py-2.5 px-2 items-center hover:bg-slate-800/30 rounded-lg transition-colors">
                         <div class="col-span-6 text-left text-slate-300">Decoy Vault & Intruder Selfie</div>
                         <div class="col-span-3 text-center text-slate-500 font-bold flex items-center justify-center gap-1">
                             <i class="fas fa-minus text-[10px]"></i> <span class="text-[9px] sm:text-[10px]">NO</span>
@@ -1078,6 +1177,16 @@
     </div>
 
     <div class="space-y-3">
+        <details class="group bg-slate-900/60 p-4 sm:p-5 rounded-xl border border-slate-800 [&_summary::-webkit-details-marker]:hidden cursor-pointer">
+            <summary class="flex items-center justify-between font-bold text-white text-xs sm:text-base">
+                <span>How does the Private Incognito Browser download files directly into Vault?</span>
+                <span class="transition group-open:rotate-180 text-cyan-400 text-xs shrink-0 ml-2"><i class="fas fa-chevron-down"></i></span>
+            </summary>
+            <p class="mt-2.5 sm:mt-3 text-slate-400 text-xs sm:text-sm leading-relaxed">
+                Vault's built-in incognito browser streams downloaded photos, videos, and documents directly into your app-isolated AES-256 encrypted storage. Media never touches public device storage, public gallery scanners, or Android's shared Download folder. Browsing history, cookies, and cache are purged automatically when closing browser sessions.
+            </p>
+        </details>
+
         <details class="group bg-slate-900/60 p-4 sm:p-5 rounded-xl border border-slate-800 [&_summary::-webkit-details-marker]:hidden cursor-pointer">
             <summary class="flex items-center justify-between font-bold text-white text-xs sm:text-base">
                 <span>How does Calculator Stealth mode work?</span>
@@ -1247,7 +1356,7 @@
 
         panels.forEach(panel => panel.classList.add('hidden'));
         tabs.forEach(tab => {
-            tab.classList.remove('active', 'border-purple-500/40', 'bg-purple-500/10', 'text-purple-300', 'border-rose-500/40', 'bg-rose-500/10', 'text-rose-300', 'border-blue-500/40', 'bg-blue-500/10', 'text-blue-300', 'border-emerald-500/40', 'bg-emerald-500/10', 'text-emerald-300', 'border-indigo-500/40', 'bg-indigo-500/10', 'text-indigo-300');
+            tab.classList.remove('active', 'border-purple-500/40', 'bg-purple-500/10', 'text-purple-300', 'border-rose-500/40', 'bg-rose-500/10', 'text-rose-300', 'border-blue-500/40', 'bg-blue-500/10', 'text-blue-300', 'border-emerald-500/40', 'bg-emerald-500/10', 'text-emerald-300', 'border-indigo-500/40', 'bg-indigo-500/10', 'text-indigo-300', 'border-cyan-500/40', 'bg-cyan-500/10', 'text-cyan-300');
             tab.classList.add('border-slate-800', 'bg-slate-950/60', 'text-slate-400');
         });
 
@@ -1270,6 +1379,8 @@
                 btnElement.classList.add('border-emerald-500/40', 'bg-emerald-500/10', 'text-emerald-300');
             } else if (featureId === 'stealth') {
                 btnElement.classList.add('border-indigo-500/40', 'bg-indigo-500/10', 'text-indigo-300');
+            } else if (featureId === 'browser') {
+                btnElement.classList.add('border-cyan-500/40', 'bg-cyan-500/10', 'text-cyan-300');
             }
         }
     }
